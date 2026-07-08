@@ -1,0 +1,4 @@
+interface:
+  display_name: "apkpure_find"
+  short_description: "Find APKPure old armeabi-v7a APK game versions."
+  default_prompt: "Use $apkpure-find to search APKPure for old APK game versions that were released before 2020 and show armeabi-v7a on the page."
